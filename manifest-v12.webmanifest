@@ -1,0 +1,32 @@
+{
+ "name": "조지아어 매일 학습지",
+ "short_name": "조지아어 학습지",
+ "lang": "ko",
+ "description": "A1·A2·A2+·Biliki·Verb 192일 조지아어 학습지",
+ "id": "/",
+ "start_url": "/?v=12",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#598e63",
+ "icons": [
+  {
+   "src": "icon-flag-192-v12.svg",
+   "sizes": "192x192",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-flag-v12.svg",
+   "sizes": "512x512",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-flag-maskable-v12.svg",
+   "sizes": "512x512",
+   "type": "image/svg+xml",
+   "purpose": "maskable"
+  }
+ ]
+}
