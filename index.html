@@ -19,13 +19,13 @@
   <body>
     <div data-app-root=""><div id="app-loading" style="max-width:480px;margin:18vh auto 0;padding:24px;text-align:center;font-family:system-ui,sans-serif;color:#24513a;line-height:1.6;"><p style="font-size:18px;font-weight:700;margin:0 0 8px;">조지아어 매일 학습지</p><p id="app-loading-msg" style="margin:0;font-size:14px;">불러오는 중이에요…</p></div></div>
     <noscript>이 학습지는 자바스크립트가 필요해요. 브라우저 설정에서 자바스크립트를 켜 주세요.</noscript>
-    <script type="module" src="assets/app.js?v=46"></script>
+    <script type="module" src="assets/app.js?v=47"></script>
     <footer style="position:fixed;right:10px;bottom:6px;z-index:9999;font-size:13px;line-height:1;color:#6b7a6b;opacity:.8;"><a href="https://open.kakao.com/o/s6vdpE1i" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">© Abigail Yu</a></footer>
     <details id="install-guide" style="position:fixed;left:10px;bottom:6px;z-index:9999;font-size:13px;color:#24513a;">
       <summary style="cursor:pointer;background:#fdfcf6;border:1px solid #d8ddc9;border-radius:999px;padding:5px 10px;list-style:none;">📱 홈 화면에 추가</summary>
       <div style="position:absolute;left:0;bottom:34px;width:min(300px,80vw);background:#fdfcf6;border:1px solid #d8ddc9;border-radius:16px;padding:12px 14px;line-height:1.55;box-shadow:0 8px 24px rgba(0,0,0,.15);">
-        <b>앱처럼 설치하기</b><br/>
-        안드로이드: Chrome 오른쪽 위 메뉴(점 세 개) → 앱 설치 (또는 홈 화면에 추가)<br/>
+        
+        안드로이드: Chrome 오른쪽 위 메뉴(점 세 개) → 앱 설치<br/>
         아이폰: Safari 공유 버튼 → 홈 화면에 추가<br/>
         <button id="install-btn" hidden style="display:none;margin-top:8px;background:#24513a;color:#fdfcf6;border:0;border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;">지금 설치하기</button>
       </div>
@@ -36,7 +36,7 @@
       window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); deferredPrompt = e; var b=document.getElementById("install-btn"); b.hidden=false; b.style.display=""; });
       document.getElementById("install-btn").addEventListener("click", async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; var b=document.getElementById("install-btn"); b.hidden=true; b.style.display="none"; });
       setTimeout(function(){var m=document.getElementById("app-loading-msg");if(m){m.innerHTML="불러오지 못했어요. 인터넷 연결을 확인하고 새로고침해 주세요.<br/><button onclick=\"location.reload()\" style=\"margin-top:10px;background:#24513a;color:#fdfcf6;border:0;border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;\">새로고침</button>";}},12000);
-      if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=46").catch(() => {});
+      if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js?v=47").catch(() => {});
     </script>
     <script data-goatcounter="https://jubilee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   </body>
